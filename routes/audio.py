@@ -89,6 +89,7 @@ def getList():
 
 @audio_bp.route('/download')
 def download_sound():
+    load_dotenv()
     api_key = os.getenv("FREESOUND_API_KEY")
 
     # 쿼리 매개변수에서 custom_id 추출

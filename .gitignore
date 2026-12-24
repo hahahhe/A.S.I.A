@@ -2,3 +2,5 @@
 uploads
 effects
 .env
+__pycache__/
+*.pyc
